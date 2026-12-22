@@ -1,0 +1,96 @@
+{
+  "dialogue": [
+    "bonjour",
+    "salut",
+    "coucou",
+    "merci",
+    "oui",
+    "non",
+    "d accord",
+    "et toi",
+    "ca va"
+  ],
+  "identite": [
+    "nom",
+    "prenom",
+    "appelle",
+    "bot",
+    "chatbot",
+    "assistant",
+    "role"
+  ],
+  "amitie": [
+    "ami",
+    "amie",
+    "amis",
+    "amies",
+    "pote",
+    "copain",
+    "copine"
+  ],
+  "apprentissage": [
+    "apprendre",
+    "corriger",
+    "retenir",
+    "memoire",
+    "phrase",
+    "reponse"
+  ],
+  "developpement": [
+    "code",
+    "python",
+    "javascript",
+    "typescript",
+    "angular",
+    "html",
+    "css",
+    "projet",
+    "bug"
+  ],
+  "humeur": [
+    "bien",
+    "super",
+    "content",
+    "triste",
+    "perdu",
+    "bloque",
+    "fatigue"
+  ],
+  "culture_generale": [
+    "pays",
+    "monde",
+    "terre",
+    "univers",
+    "espace",
+    "galaxie",
+    "religion",
+    "foi",
+    "croyance"
+  ],
+  "pays": [
+    "france",
+    "espagne",
+    "italie",
+    "allemagne",
+    "portugal",
+    "maroc",
+    "algerie",
+    "tunisie",
+    "canada",
+    "japon",
+    "chine",
+    "bresil",
+    "russie"
+  ],
+  "religions": [
+    "christianisme",
+    "islam",
+    "judaisme",
+    "bouddhisme",
+    "hindouisme",
+    "dieu",
+    "bible",
+    "coran",
+    "torah"
+  ]
+}

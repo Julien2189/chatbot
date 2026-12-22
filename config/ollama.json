@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "host": "http://localhost:11434",
+  "model": "qwen3:0.6b",
+  "api_mode": "chat",
+  "temperature": 0.05,
+  "timeout": 90,
+  "num_predict": 180,
+  "think": false,
+  "keep_alive": "5m",
+  "system_prompt": "Donne une réponse factuelle, simple et autonome. Évite les salutations, les questions de relance et les phrases de remplissage.",
+  "ask_before_learning": true,
+  "auto_fallback": true,
+  "show_auto_fallback_errors": true,
+  "learn_volatile_facts": false,
+  "retry_bad_answers": true,
+  "require_explicit_learning_confirmation": true,
+  "reject_repetitions": true
+}

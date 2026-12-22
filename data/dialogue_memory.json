@@ -1,0 +1,39 @@
+{
+  "friendship": false,
+  "bot_name": "JLQ",
+  "history": [
+    {
+      "user": "hello robert",
+      "bot": "Salut ! Comment ça va ?"
+    },
+    {
+      "user": "ca va et toi",
+      "bot": "Moi aussi ça va bien, merci de demander 🙂"
+    },
+    {
+      "user": "quel heure es t il ?",
+      "bot": "Il est 16:21."
+    },
+    {
+      "user": "quel jour ?",
+      "bot": "Nous sommes le mercredi 15 juillet."
+    },
+    {
+      "user": "quelle annee ?",
+      "bot": "Je comprends que c'est une question, mais je n'ai pas la réponse."
+    },
+    {
+      "user": "date d aujourd hui ?",
+      "bot": "Nous sommes le mercredi 15 juillet."
+    },
+    {
+      "user": "nous sommes en quelle annees?",
+      "bot": "Je n'ai pas réussi à demander à Qwen/Ollama. Détail : Ollama ne répond pas : HTTP Error 404: Not Found.\nJe ne l'ai pas enregistrée. Essaie une question plus précise ou un modèle plus grand."
+    }
+  ],
+  "last_bot_question": null,
+  "user_mood": "bien",
+  "user_name": null,
+  "bot_kind": "chatbot",
+  "last_topic": null
+}

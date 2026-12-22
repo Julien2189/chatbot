@@ -1,0 +1,207 @@
+{
+  "ask_identity": {
+    "threshold": 0.7,
+    "patterns": [
+      "qui es tu",
+      "tu es qui",
+      "t es qui",
+      "tes qui",
+      "qui tu es",
+      "qui est tu",
+      "tu es quoi",
+      "c est quoi toi",
+      "c quoi toi",
+      "tu sers a quoi",
+      "a quoi tu sers",
+      "c est quoi ton role",
+      "quel est ton role"
+    ]
+  },
+  "ask_bot_name": {
+    "threshold": 0.7,
+    "patterns": [
+      "tu t appelles comment",
+      "tu t appelle comment",
+      "tu t appel comment",
+      "tu t apel koment",
+      "tu t apelle coment",
+      "comment tu t appelles",
+      "comment tu t appel",
+      "comment tu t apelle",
+      "comment t appelles tu",
+      "c est quoi ton nom",
+      "c quoi ton nom",
+      "ton nom c est quoi",
+      "quel est ton nom",
+      "ton prenom c est quoi"
+    ]
+  },
+  "ask_capabilities": {
+    "threshold": 0.7,
+    "patterns": [
+      "tu peux faire quoi",
+      "qu est ce que tu peux faire",
+      "tu sais faire quoi",
+      "qu es que tu peux fair",
+      "tu comprend quoi",
+      "tu comprends quoi",
+      "tu sais quoi faire",
+      "aide moi a comprendre ce que tu fais",
+      "explique tes capacites"
+    ]
+  },
+  "ask_conjugation_capacity": {
+    "threshold": 0.72,
+    "patterns": [
+      "tu connais la conjugaison",
+      "connais tu la conjugaison",
+      "tu sais conjuguer",
+      "est ce que tu sais conjuguer",
+      "tu peut conjuguer",
+      "tu peux conjuguer"
+    ]
+  },
+  "ask_math_capacity": {
+    "threshold": 0.72,
+    "patterns": [
+      "tu connais les maths",
+      "tu sais faire des maths",
+      "tu peux calculer",
+      "tu fais les calculs",
+      "tu comprends les mathematiques"
+    ]
+  },
+  "ask_memory": {
+    "threshold": 0.72,
+    "patterns": [
+      "tu as de la memoire",
+      "tu peux retenir",
+      "tu retiens ce que je dis",
+      "tu te souviens de moi",
+      "tu sauvegardes",
+      "tu enregistres"
+    ]
+  },
+  "ask_learning": {
+    "threshold": 0.72,
+    "patterns": [
+      "comment je peux t apprendre",
+      "je peux t apprendre des choses",
+      "tu peux apprendre",
+      "comment t apprendre une phrase",
+      "apprend une phrase",
+      "apprendre une reponse"
+    ]
+  },
+  "confused_user": {
+    "threshold": 0.7,
+    "patterns": [
+      "je ne comprends pas",
+      "je comprend pas",
+      "je compren pa",
+      "je suis perdu",
+      "je bloque",
+      "j ai du mal",
+      "explique moi simplement",
+      "aide moi je comprends pas"
+    ]
+  },
+  "want_discussion": {
+    "threshold": 0.72,
+    "patterns": [
+      "parle avec moi",
+      "on discute",
+      "je veux discuter",
+      "je veut discuter",
+      "discutons",
+      "tiens moi compagnie",
+      "raconte moi quelque chose"
+    ]
+  },
+  "topic_politics": {
+    "threshold": 0.74,
+    "patterns": [
+      "tu connais la politique",
+      "connais tu la politique",
+      "tu peux parler politique",
+      "tu sais ce que c est la politique"
+    ]
+  },
+  "topic_code": {
+    "threshold": 0.74,
+    "patterns": [
+      "tu connais le code",
+      "tu connais angular",
+      "tu connais python",
+      "tu connais javascript",
+      "tu peux parler programmation",
+      "tu connais typescript"
+    ]
+  },
+  "topic_country": {
+    "threshold": 0.7,
+    "patterns": [
+      "tu connais les pays",
+      "parle moi des pays",
+      "c est quoi un pays",
+      "combien de pays dans le monde",
+      "c koi un pays",
+      "explique les pays",
+      "les pays du monde",
+      "capitale de la france"
+    ]
+  },
+  "topic_world": {
+    "threshold": 0.7,
+    "patterns": [
+      "tu connais le monde",
+      "c est quoi le monde",
+      "parle moi du monde",
+      "explique le monde",
+      "le monde c est quoi",
+      "c koi le monde"
+    ]
+  },
+  "topic_earth": {
+    "threshold": 0.7,
+    "patterns": [
+      "tu connais la terre",
+      "c est quoi la terre",
+      "parle moi de la terre",
+      "explique la terre",
+      "la terre c est quoi",
+      "notre planete",
+      "la terre est plate",
+      "age de la terre"
+    ]
+  },
+  "topic_universe": {
+    "threshold": 0.7,
+    "patterns": [
+      "tu connais l univers",
+      "c est quoi l univers",
+      "parle moi de l univers",
+      "explique l univers",
+      "c est quoi l espace",
+      "parle moi de l espace",
+      "c est quoi une galaxie",
+      "age de l univers"
+    ]
+  },
+  "topic_religion": {
+    "threshold": 0.7,
+    "patterns": [
+      "tu connais la religion",
+      "c est quoi une religion",
+      "parle moi des religions",
+      "explique la religion",
+      "c est quoi la foi",
+      "dieu existe",
+      "quelle est la vraie religion",
+      "c est quoi l islam",
+      "c est quoi le christianisme",
+      "c est quoi le judaisme",
+      "c est quoi le bouddhisme"
+    ]
+  }
+}

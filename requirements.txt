@@ -1,0 +1,9 @@
+# JLQ Chatbot Studio v1.8
+# Aucune dépendance Python externe obligatoire.
+# Python 3.10+ conseillé.
+
+# SQLite est déjà intégré à Python : import sqlite3
+# Ollama/Qwen est optionnel et se lance à part sur le PC.
+
+# Optionnel pour les expériences mini-transformer / mini-LLM dans experiments/ :
+# torch

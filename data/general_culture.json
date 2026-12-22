@@ -1,0 +1,219 @@
+{
+  "pays": {
+    "threshold": 0.68,
+    "aliases": [
+      "pays",
+      "nations",
+      "etat",
+      "etats",
+      "continent",
+      "frontiere"
+    ],
+    "patterns": [
+      "c est quoi un pays",
+      "qu est ce qu un pays",
+      "explique moi les pays",
+      "parle moi des pays",
+      "tu connais les pays",
+      "un pays c est quoi"
+    ],
+    "answer": "Un pays est un territoire organisé avec une population, des lois, un gouvernement et souvent des frontières reconnues. Exemple : la France, le Maroc, le Japon ou le Brésil."
+  },
+  "france": {
+    "threshold": 0.76,
+    "aliases": [
+      "france",
+      "pays france",
+      "republique francaise"
+    ],
+    "patterns": [
+      "parle moi de la france",
+      "parle moi de france",
+      "c est quoi la france",
+      "tu connais la france",
+      "explique moi la france"
+    ],
+    "answer": "La France est un pays d'Europe occidentale. Sa capitale est Paris, sa langue officielle est le français et elle fait partie de l'Union européenne."
+  },
+  "monde": {
+    "threshold": 0.68,
+    "aliases": [
+      "monde",
+      "humanite",
+      "societe"
+    ],
+    "patterns": [
+      "c est quoi le monde",
+      "qu est ce que le monde",
+      "explique le monde",
+      "parle moi du monde",
+      "tu connais le monde",
+      "le monde c est quoi"
+    ],
+    "answer": "Le monde peut vouloir dire la Terre et tout ce qu'elle contient : les pays, les humains, les animaux, les océans, les cultures et les sociétés."
+  },
+  "terre": {
+    "threshold": 0.68,
+    "aliases": [
+      "terre",
+      "planete terre",
+      "notre planete",
+      "globe"
+    ],
+    "patterns": [
+      "c est quoi la terre",
+      "qu est ce que la terre",
+      "explique la terre",
+      "parle moi de la terre",
+      "tu connais la terre",
+      "la terre c est quoi"
+    ],
+    "answer": "La Terre est notre planète. Elle tourne autour du Soleil, possède de l'eau liquide, une atmosphère, des continents, des océans et abrite la vie connue."
+  },
+  "univers": {
+    "threshold": 0.68,
+    "aliases": [
+      "univers",
+      "espace",
+      "cosmos",
+      "galaxie",
+      "etoiles",
+      "systeme solaire"
+    ],
+    "patterns": [
+      "c est quoi l univers",
+      "qu est ce que l univers",
+      "explique l univers",
+      "parle moi de l univers",
+      "tu connais l univers",
+      "l univers c est quoi",
+      "c est quoi l espace",
+      "parle moi de l espace",
+      "c est quoi une galaxie"
+    ],
+    "answer": "L'Univers contient tout ce qui existe physiquement : l'espace, le temps, les galaxies, les étoiles, les planètes, la matière et l'énergie. Notre galaxie s'appelle la Voie lactée."
+  },
+  "religion": {
+    "threshold": 0.68,
+    "aliases": [
+      "religion",
+      "religions",
+      "foi",
+      "croyance",
+      "dieu",
+      "spiritualite"
+    ],
+    "patterns": [
+      "c est quoi une religion",
+      "qu est ce qu une religion",
+      "explique la religion",
+      "parle moi des religions",
+      "tu connais la religion",
+      "la religion c est quoi",
+      "c est quoi la foi",
+      "c est quoi dieu"
+    ],
+    "answer": "Une religion est un ensemble de croyances, de pratiques, de textes, de traditions et de valeurs qui donnent un sens spirituel à la vie. Je peux en parler de façon neutre et respectueuse."
+  },
+  "christianisme": {
+    "threshold": 0.7,
+    "aliases": [
+      "christianisme",
+      "chretien",
+      "chretiens",
+      "jesus",
+      "eglise"
+    ],
+    "patterns": [
+      "c est quoi le christianisme",
+      "parle moi du christianisme",
+      "tu connais le christianisme",
+      "qui est jesus"
+    ],
+    "answer": "Le christianisme est une religion centrée sur Jésus-Christ. Ses textes principaux sont dans la Bible, et il existe plusieurs branches comme le catholicisme, le protestantisme et l'orthodoxie."
+  },
+  "islam": {
+    "threshold": 0.7,
+    "aliases": [
+      "islam",
+      "musulman",
+      "musulmans",
+      "coran",
+      "allah"
+    ],
+    "patterns": [
+      "c est quoi l islam",
+      "parle moi de l islam",
+      "tu connais l islam",
+      "c est quoi le coran"
+    ],
+    "answer": "L'islam est une religion monothéiste. Son texte principal est le Coran, et les musulmans croient en un Dieu unique, appelé Allah en arabe."
+  },
+  "judaisme": {
+    "threshold": 0.7,
+    "aliases": [
+      "judaisme",
+      "juif",
+      "juifs",
+      "torah",
+      "synagogue"
+    ],
+    "patterns": [
+      "c est quoi le judaisme",
+      "parle moi du judaisme",
+      "tu connais le judaisme",
+      "c est quoi la torah"
+    ],
+    "answer": "Le judaïsme est une religion monothéiste ancienne. La Torah est un texte central, et ses traditions ont fortement influencé le christianisme et l'islam."
+  },
+  "bouddhisme": {
+    "threshold": 0.7,
+    "aliases": [
+      "bouddhisme",
+      "bouddhiste",
+      "bouddha",
+      "meditation"
+    ],
+    "patterns": [
+      "c est quoi le bouddhisme",
+      "parle moi du bouddhisme",
+      "tu connais le bouddhisme",
+      "qui est bouddha"
+    ],
+    "answer": "Le bouddhisme est une tradition spirituelle issue des enseignements du Bouddha. Il parle beaucoup de souffrance, de méditation, d'éthique et d'éveil spirituel."
+  },
+  "hindouisme": {
+    "threshold": 0.7,
+    "aliases": [
+      "hindouisme",
+      "hindou",
+      "hindous",
+      "inde",
+      "karma"
+    ],
+    "patterns": [
+      "c est quoi l hindouisme",
+      "parle moi de l hindouisme",
+      "tu connais l hindouisme",
+      "c est quoi le karma"
+    ],
+    "answer": "L'hindouisme est une grande tradition religieuse et culturelle originaire de l'Inde. Elle comprend de nombreux textes, divinités, pratiques et notions comme le karma et le dharma."
+  },
+  "mars": {
+    "threshold": 0.76,
+    "aliases": [
+      "mars",
+      "planete mars",
+      "planete rouge"
+    ],
+    "patterns": [
+      "c est quoi mars",
+      "parle moi de mars",
+      "parle moi de la planete mars",
+      "mars est une planete",
+      "tu connais mars",
+      "la planete rouge"
+    ],
+    "answer": "Mars est la quatrième planète du Système solaire en partant du Soleil. On l'appelle la planète rouge à cause des oxydes de fer présents à sa surface."
+  }
+}
